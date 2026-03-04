@@ -2,6 +2,8 @@
 
 Bootable [Homebrew](https://brew.sh/)!
 
+<img width="811" height="447" alt="Screenshot of a booted Linux system on a Virtual Terminal displaying a fastfetch output to it." src="https://github.com/user-attachments/assets/6bf46551-db7a-43ce-a056-d67ae334a782" />
+
 This is a script that generates a """""bootable""""" homebrew-based disk image for... your amusement I guess?
 
 ## Building & Running
